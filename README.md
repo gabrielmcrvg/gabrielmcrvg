@@ -1,7 +1,7 @@
 # Olá, eu sou o Gabriel 👋
 
 Formado em Análise e Desenvolvimento de Sistemas (Estácio), moro em Rio das Ostras/RJ
-e busco minha primeira oportunidade em **suporte de TI, back-end ou banco de dados**.
+e quero ingressar profissionalmente nas áreas de **suporte de TI, desenvolvimento back-end e banco de dados**.
 
 ### 🎓 Formação
 - Tecnólogo em Análise e Desenvolvimento de Sistemas, Estácio (2023)
@@ -18,10 +18,12 @@ e busco minha primeira oportunidade em **suporte de TI, back-end ou banco de dad
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)
 
 ### 📂 Projetos em destaque
-- **E-Commerce API**: trabalho final do curso Programador Back-End (SENAI-RJ). API REST com Python, FastAPI e SQLAlchemy.
-- **Saturn Express**: projeto de banco de dados feito em equipe. Modelagem, consultas SQL, backup e controle de acesso no MySQL.
-- **Multi-instância**: [uma linha descrevendo o projeto]
+- **[E-Commerce API](https://github.com/gabrielmcrvg/Projeto-de-E-Commerce---SENAI)**: trabalho final do curso Programador Back-End (SENAI-RJ). API REST com Python, FastAPI, SQLAlchemy, Pydantic e autenticação JWT.
+- **Saturn Express**: banco de dados para logística, feito em equipe como trabalho final do curso de DBA (SENAI-RJ). MySQL com stored procedures e transações, triggers, views e mais de 1.100 registros de teste.
+- **Gerenciador Multi-instância**: app desktop (Electron/Node.js) que monitora várias sessões web, detecta travamentos e quedas de conexão e se recupera sozinho, com alertas no WhatsApp. Feito com assistente de IA (Claude Code): eu defini os requisitos, testei e iterei até a versão 1.1.9.
 
 ### 🌎 Idiomas
 Inglês avançado (EF SET C1)
 
+### 📫 Contato
+[LinkedIn](https://linkedin.com/in/gabriel-mercon) · gabmercon@gmail.com
