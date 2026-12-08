@@ -25,5 +25,3 @@ e busco minha primeira oportunidade em **suporte de TI, back-end ou banco de dad
 ### 🌎 Idiomas
 Inglês avançado (EF SET C1)
 
-### 📫 Contato
-[LinkedIn](COLE_O_LINK) · gabriel@SEU_EMAIL
